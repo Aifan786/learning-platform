@@ -25,5 +25,8 @@ src/main/java/com/learningplatform
    ```
    mvn spring-boot:run
    ```
-4. API documentation (Swagger UI): http://localhost:8080/swagger-ui.html
+4. API documentation (Swagger UI): http://localhost:8080/swagger-ui.html  And API docs: http://localhost:8080/v3/api-docs
 
+![img.png](img.png)
+
+![img_2.png](img_2.png)
