@@ -52,10 +52,9 @@ public class CohortService {
         List<Cohort> cohorts = cohortRepository.findByCourseId(courseId);
         List<CohortResponse> responseList = new ArrayList<>();
 
-//        System.out.println("cohorts: "+ cohorts);
-
         for (Cohort cohort : cohorts) {
             CohortResponse response = mapToResponse(cohort);
+//            System.out.println("response: "+ response.getName());
             responseList.add(response);
         }
 
